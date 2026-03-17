@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Contact.css">
+    <script src="./form.js" defer></script>
+</head>
+
+<body>
+
+    <div id=" warpper">
+        <div class="nav-container">
+            <div id="navbar">
+                <p><a href="#">Home</a></p>
+                <a href="./Category.html"> <select name="" id="select-category">
+                        <option>select Category</option>
+                    </select>
+                </a>
+                <p><a href="./Contact.html">Contact</a></p>
+                <p><a href="./Signup.html">Signup</a></p>
+                <p><a href="./Profile.html">Profile</a></p>
+
+            </div>
+        </div>
+
+
+        <div class="Fcontainer">
+            <h2>Submit Your Query</h2>
+            <div class="form-wrapper">
+                <form id="form-conatiner">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+                    <label for="query">Your Query</label>
+                    <textarea id="query" name="query" placeholder="Write your query here..." required></textarea>
+
+                    <button type="submit" id="formDa">Submit Query</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
